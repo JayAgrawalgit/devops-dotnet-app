@@ -1,0 +1,16 @@
+# .NET
+bin/
+obj/
+out/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# OS
+*.log
+*.zip
+
+# IDE
+.vscode/
